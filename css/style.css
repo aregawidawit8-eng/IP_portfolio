@@ -161,3 +161,90 @@ h2 + p {
 legend ~ label {
     font-weight: 600;
 }
+/* ---------- Forms ---------- */
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    border: 2px solid #2563EB;
+    font-family: inherit;
+    font-size: 1rem;
+}
+/* ---------- Abbreviations ---------- */
+
+abbr[title] {
+    cursor: help;
+    text-decoration: underline dotted;
+}
+[class*="btn"] {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+/* ---------- Link Icons ---------- */
+
+/* External links */
+a[href^="https"]::after {
+    content: " ↗";
+}
+
+/* Email links */
+a[href^="mailto"]::before {
+    content: "✉ ";
+}
+
+/* Phone links */
+a[href^="tel"]::before {
+    content: "☎ ";
+}
+
+/* Download links */
+a[download]::before {
+    content: "⬇ ";
+}
+h2::before {
+    content: "// ";
+    color: #F59E0B;
+}
+h2 + p::first-line {
+    font-weight: 600;
+}
+/* ---------- Link States ---------- */
+
+a:link {
+    color: #2563EB;
+}
+
+a:visited {
+    color: #64748B;
+}
+
+a:hover {
+    color: #F59E0B;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #1E293B;
+}
+/* ---------- Button Hover Effects ---------- */
+
+.btn:hover {
+    background-color: #1D4ED8;
+}
+
+.btn-secondary:hover {
+    background-color: #475569;
+}
+/* ---------- List Positions ---------- */
+
+ol li:first-child {
+    font-weight: 600;
+}
+/* ---------- Striped Tables ---------- */
+
+tbody tr:nth-child(even) {
+    background-color: #E8EEF6;
+}
