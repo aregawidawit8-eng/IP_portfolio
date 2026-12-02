@@ -1,21 +1,13 @@
-
-/* ==========================================
-   Portfolio Stylesheet
-   ========================================== */
-
-/* ---------- Palette ---------- */
-
-/*
+/* ---------- Color Palette ---------- 
    Primary: #2563EB
-   Dark: #1E293B
-   Accent: #F59E0B
-   Light: #F8FAFC
-   Muted: #64748B
-   White: #FFFFFF
+   Dark:    #1E293B
+   Accent:  #F59E0B
+   Light:   #F8FAFC
+   Muted:   #64748B
+   White:   #FFFFFF
 */
 
-
-/* ---------- Colors and Base ---------- */
+/* ---------- Base ---------- */
 
 body {
     background-color: #F8FAFC;
@@ -24,6 +16,8 @@ body {
     font-size: 1rem;
     line-height: 1.6;
 }
+
+/* ---------- Colors ---------- */
 
 h1 {
     color: #2563EB;
@@ -48,12 +42,21 @@ html {
     font-size: 16px;
 }
 
+
+/* ---------- Headings ---------- */
+
 h1 {
     font-size: 2.5rem;
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
 }
 
 h2 {
     font-size: 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
 }
 
 h3 {
@@ -61,24 +64,15 @@ h3 {
 }
 
 
-/* ---------- Typography ---------- */
-
-h1 {
-    text-align: center;
-    font-weight: 700;
-    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
-}
-
-h2 {
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    font-weight: 600;
-}
+/* ---------- Links ---------- */
 
 a {
     color: #2563EB;
     text-decoration: none;
 }
+
+
+/* ---------- Other Text ---------- */
 
 blockquote {
     font-size: 1.2em;
@@ -87,4 +81,83 @@ blockquote {
 
 code, pre {
     font-family: 'Courier New', monospace;
+}
+
+/* ---------- Grouping Selector ---------- */
+
+h1, h2, h3 {
+    line-height: 1.2;
+    font-weight: 600;
+}
+
+
+/* ---------- Components ---------- */
+
+.tagline {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #64748B;
+    letter-spacing: 1px;
+}
+
+
+/* ---------- Buttons ---------- */
+
+.btn {
+    background-color: #2563EB;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    background-color: #64748B;
+}
+
+
+/* ---------- Project Cards ---------- */
+
+.card {
+    background-color: #FFFFFF;
+}
+
+
+/* ---------- Contact Section ---------- */
+
+#contact {
+    background-color: #E8EEF6;
+}
+
+
+/* ---------- Combinators ---------- */
+
+/* Descendant Selector */
+
+nav a {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+}
+
+
+/* Child Selector */
+
+.card > p {
+    color: #64748B;
+}
+
+
+/* Adjacent Sibling Selector */
+
+h2 + p {
+    font-size: 1.1rem;
+}
+
+
+/* General Sibling Selector */
+
+legend ~ label {
+    font-weight: 600;
 }
