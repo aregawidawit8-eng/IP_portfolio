@@ -1,11 +1,90 @@
+
 /* ==========================================
-Portfolio stylesheet — Abebe Kebede
-========================================== */
-/* ---------- Base ---------- */
+   Portfolio Stylesheet
+   ========================================== */
+
+/* ---------- Palette ---------- */
+
+/*
+   Primary: #2563EB
+   Dark: #1E293B
+   Accent: #F59E0B
+   Light: #F8FAFC
+   Muted: #64748B
+   White: #FFFFFF
+*/
+
+
+/* ---------- Colors and Base ---------- */
+
 body {
-background-color: #f4f6f9; /* very light grey-blue */
-font-family: Arial, sans-serif;
+    background-color: #F8FAFC;
+    color: #1E293B;
+    font-family: 'Poppins', Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
 }
+
 h1 {
-color: orange; /* test colour, replaced in Lab 16 */
+    color: #2563EB;
+}
+
+h2 {
+    color: rgb(37, 99, 235);
+}
+
+h3 {
+    color: hsl(221, 83%, 53%);
+}
+
+mark {
+    background-color: rgba(245, 158, 11, 0.35);
+}
+
+
+/* ---------- Units ---------- */
+
+html {
+    font-size: 16px;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+
+/* ---------- Typography ---------- */
+
+h1 {
+    text-align: center;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+a {
+    color: #2563EB;
+    text-decoration: none;
+}
+
+blockquote {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+code, pre {
+    font-family: 'Courier New', monospace;
 }
