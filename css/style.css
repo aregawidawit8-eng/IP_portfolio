@@ -150,8 +150,17 @@ h1, h2, h3 {
 
 /* ---------- Contact Section ---------- */
 
+/* ---------- Contact ---------- */
 #contact {
-    background-color: #E8EEF6;
+    background-image: linear-gradient(
+        rgba(248, 250, 252, 0.88),
+        rgba(248, 250, 252, 0.88)
+    ),
+    url("../images/contact-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
 }
 
 
@@ -366,4 +375,58 @@ caption {
 
 ul ul {
     list-style-type: square;
+}
+/* ---------- Header ---------- */
+header {
+    background-image: url("../images/pattern.png"),
+                      linear-gradient(135deg, #2563EB, #1E293B);
+    color: #FFFFFF;
+}
+header h1 {
+    color: #FFFFFF;
+}
+
+header .tagline {
+    color: rgba(255, 255, 255, 0.85);
+}
+
+header nav a:link,
+header nav a:visited {
+    color: #FFFFFF;
+    border-color: rgba(255, 255, 255, 0.6);
+}
+
+header nav a:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+header .btn {
+    background-color: #F59E0B;
+    color: #1E293B;
+}
+/* ---------- Aside ---------- */
+aside {
+    background-image: radial-gradient(
+        circle at top left,
+        #FEF3C7,
+        #FFFFFF 70%
+    );
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background-color: #1E293B;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* ---------- Dialog backdrop ---------- */
+dialog::backdrop {
+    background-color: rgba(37, 99, 235, 0.6);
+}
+.card img {
+    opacity: 0.85;
+}
+
+.card:hover img {
+    opacity: 1;
 }
