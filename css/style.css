@@ -309,7 +309,7 @@ ol li:first-child {
 /* ---------- Striped Tables ---------- */
 
 tbody tr:nth-child(even) {
-    background-color: #E8EEF6;
+    background-color: #052550;
 }
 /* ---------- Logo and Profile Image ---------- */
 
@@ -699,7 +699,8 @@ textarea {
 
 .btn,
 nav a {
-    transition: background-color 0.3s ease;
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
 }
 
 .card img {

@@ -1,203 +1,282 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="discription" content="portfolio of dawit aregawi, software engineering student and
-                                        aspiring web developer in addis ababa.">
+
+    <meta name="description" content="Portfolio of Dawit Aregawi, software engineering student and aspiring web developer in Addis Ababa.">
+
     <meta name="author" content="Dawit Aregawi">
-    <meta name="keywords" content="dawit aregawi, portfolio, software engineering, web developer, HTML">
 
-    <title>projects | Dawit Aregawi</title>
+    <meta name="keywords" content="Dawit Aregawi, portfolio, software engineering, web developer, HTML">
+
+    <title>Projects | Dawit Aregawi</title>
+
     <link rel="icon" type="image/png" href="images/favicon.png?v=2">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
-    rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
 
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+
     <header>
-                <p> <a href="index.html"> Back to Home</a> </p>
+        <p>
+            <a href="index.html">Back to Home</a>
+        </p>
 
         <h1>My Projects</h1>
     </header>
 
     <main>
+
+        <!-- Project Summary Table -->
         <section>
-        <h2>Project Summary</h2>
 
-            <div class="table-wrap"></div>
-            <table>
-                <caption>Project Summary</caption>
+            <h2>Project Summary</h2>
 
-                <thead>
-                    <tr>
-                        <th>Project</th>
-                        <th>Language</th>
-                        <th>Year</th>
-                        <th>Link</th>
-                    </tr>
-                </thead>
+            <div class="table-wrap">
 
-                <tbody>
-                    <tr>
-                        <td>MEDLINK</td>
-                        <td>JavaScript</td>
-                        <td><time datetime="2026">2026</time></td>
-                        <td><a href="https://github.com/dagmawileulseged-ctrl/MedLink">View project</a></td>
-                    </tr>
-                    <tr>
-                        <td>Library Management System</td>
-                        <td>Python</td>
-                        <td><time datetime="2025">2025</time></td>
-                        <td><a href="#library">View project</a></td>
-                    </tr>
-                    <tr>
-                        <td>Voting System</td>
-                        <td>c++</td>
-                        <td><time datetime="2025">2025</time></td>
-                        <td><a href="https://github.com/The-Biruk-Abrham/AASTU-DB-Project-Group-3">View project</a></td>
-                    </tr>
-                </tbody>
+                <table>
+                    <caption>Project Summary</caption>
 
-                <tfoot>
-                    <tr>
-                        <th colspan="3">Total projects</th>
-                        <th>3</th>
-                    </tr>
-                </tfoot>
-            </table>
+                    <thead>
+                        <tr>
+                            <th>Project</th>
+                            <th>Language</th>
+                            <th>Year</th>
+                            <th>Link</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>MEDLINK</td>
+                            <td>JavaScript</td>
+                            <td><time datetime="2026">2026</time></td>
+                            <td>
+                                <a href="https://github.com/dagmawileulseged-ctrl/MedLink">
+                                    View project
+                                </a>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Library Management System</td>
+                            <td>Python</td>
+                            <td><time datetime="2025">2025</time></td>
+                            <td>
+                                <a href="#library">View project</a>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Voting System</td>
+                            <td>C++</td>
+                            <td><time datetime="2025">2025</time></td>
+                            <td>
+                                <a href="https://github.com/The-Biruk-Abrham/AASTU-DB-Project-Group-3">
+                                    View project
+                                </a>
+                            </td>
+                        </tr>
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <th colspan="3">Total projects</th>
+                            <th>3</th>
+                        </tr>
+                    </tfoot>
+
+                </table>
+
             </div>
-            </section>
 
-        <section>
-            <article class="card">
-            <h2>MEDLINK</h2>
-
-            <img class="screenshot" src="images/project-medlink.png" alt="Screenshot of the medlink"
-            width="400" height="250">
-                        <p>the project's Dashboard done by my team at INSA summer camp.</p>
-
-            
-                <h3>Watch the demo</h3>
-
-                <video controls
-                    poster="images/project-demo-poster.png"
-                    width="640"
-                    height="360">
-
-                    <source src="media/project-demo.mp4" type="video/mp4">
-
-                    <source src="media/project-demo.webm" type="video/webm">
-
-                    <track src="media/project-demo.vtt"
-                        kind="captions"
-                        srclang="en"
-                        label="English"
-                        default>
-
-                     Your browser does not support the video tag.
-
-                </video>
-
-        <details >
-            <summary>How We built it</summary>
-            <ol>
-                <li>We planned the project's features.</li>
-                <li>We created the HTML structure then added CSS to style.</li>
-                <li>We used JavaScript to make our project dynamic.</li>
-                <li>We used nestjs for backend and nextjs for frontend as our freamworks.</li>
-            </ol>
-        </details>
-
-            
-
-            <h3>Technologies Used</h3>
-            <ul>
-                <li>HTML and CSS</li>
-                <li>JavaScript</li>
-                <li>nestjs and nextjs</li>
-            </ul>
-            </article>
-
-            <article class="card">
-            <h2>Library Management System</h2>
-
-            <p>A system for managing books and borrowing records.</p>
-            <img class="screenshot" src="images/project-library.png" alt="Screenshot of the library management system"
-            width="400" height="250">
-
-            <details>
-                <summary>How I built it</summary>
-                <ol>
-                <li>I identified the library system requirements.</li>
-                <li>I designed the book and borrower data structures.</li>
-                <li>I wrote code to add and search for books.</li>
-                <li>I implemented borrowing and returning operations.</li>
-            </ol>
-            </details>
-            
-            
-
-            <h3>Technologies Used</h3>
-            <ul>
-                <li>C++</li>
-                <li>SQL</li>
-            </ul>
-            </article>
-
-            <article class="card">
-            <h2>Voting System</h2>
-
-
-            <p>A voting system that allows eligible users to vote
-            and helps manage and count votes.</p>
-            <img class="screenshot" src="images/project-voting_system.png" alt="Screenshot of the voting system showing a list of candidates"
-            width="400" height="250">
-
-            <details>
-                <summary>How I built it</summary>
-            <ol>
-                <li>I identified the requirements of the voting system.</li>
-                <li>I designed the user interface for voters and administrators.</li>
-                <li>I implemented voter registration and authentication.</li>
-                <li>I developed the voting process and vote-counting functionality.</li>
-            </ol>
-            </details>
-            
-
-            <h3>Technologies Used</h3>
-            <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JavaScript</li>
-                <li>Python</li>
-                <li>Django</li>
-                <li>PostgreSQL</li>
-            </ul>
-            </article>
         </section>
+
+
+        <!-- Detailed Project Cards -->
+        <section>
+
+            <h2>Project Details</h2>
+
+            <div class="project-grid">
+
+                <!-- MEDLINK -->
+                <article class="card">
+
+                    <h2>MEDLINK</h2>
+
+                    <img
+                        class="screenshot"
+                        src="images/project-medlink.png"
+                        alt="Screenshot of the MedLink project"
+                        width="400"
+                        height="250"
+                    >
+
+                    <p>
+                        The project's dashboard was done by my team at
+                        INSA summer camp.
+                    </p>
+
+                    <h3>Watch the demo</h3>
+
+                    <video
+                        controls
+                        poster="images/project-demo-poster.png"
+                        width="640"
+                        height="360"
+                    >
+
+                        <source src="media/project-demo.mp4" type="video/mp4">
+
+                        <source src="media/project-demo.webm" type="video/webm">
+
+                        <track
+                            src="media/project-demo.vtt"
+                            kind="captions"
+                            srclang="en"
+                            label="English"
+                            default
+                        >
+
+                        Your browser does not support the video tag.
+
+                    </video>
+
+                    <details>
+                        <summary>How We Built It</summary>
+
+                        <ol>
+                            <li>We planned the project's features.</li>
+                            <li>We created the HTML structure then added CSS to style.</li>
+                            <li>We used JavaScript to make our project dynamic.</li>
+                            <li>We used NestJS for backend and Next.js for frontend as our frameworks.</li>
+                        </ol>
+                    </details>
+
+                    <h3>Technologies Used</h3>
+
+                    <ul>
+                        <li>HTML and CSS</li>
+                        <li>JavaScript</li>
+                        <li>NestJS and Next.js</li>
+                    </ul>
+
+                </article>
+
+
+                <!-- Library Management System -->
+                <article class="card" id="library">
+
+                    <h2>Library Management System</h2>
+
+                    <p>
+                        A system for managing books and borrowing records.
+                    </p>
+
+                    <img
+                        class="screenshot"
+                        src="images/project-library.png"
+                        alt="Screenshot of the library management system"
+                        width="400"
+                        height="250"
+                    >
+
+                    <details>
+                        <summary>How I Built It</summary>
+
+                        <ol>
+                            <li>I identified the library system requirements.</li>
+                            <li>I designed the book and borrower data structures.</li>
+                            <li>I wrote code to add and search for books.</li>
+                            <li>I implemented borrowing and returning operations.</li>
+                        </ol>
+                    </details>
+
+                    <h3>Technologies Used</h3>
+
+                    <ul>
+                        <li>C++</li>
+                        <li>SQL</li>
+                    </ul>
+
+                </article>
+
+
+                <!-- Voting System -->
+                <article class="card">
+
+                    <h2>Voting System</h2>
+
+                    <p>
+                        A voting system that allows eligible users to vote
+                        and helps manage and count votes.
+                    </p>
+
+                    <img
+                        class="screenshot"
+                        src="images/project-voting_system.png"
+                        alt="Screenshot of the voting system showing a list of candidates"
+                        width="400"
+                        height="250"
+                    >
+
+                    <details>
+                        <summary>How I Built It</summary>
+
+                        <ol>
+                            <li>I identified the requirements of the voting system.</li>
+                            <li>I designed the user interface for voters and administrators.</li>
+                            <li>I implemented voter registration and authentication.</li>
+                            <li>I developed the voting process and vote-counting functionality.</li>
+                        </ol>
+                    </details>
+
+                    <h3>Technologies Used</h3>
+
+                    <ul>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Python</li>
+                        <li>Django</li>
+                        <li>PostgreSQL</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
+        </section>
+
     </main>
-    
 
 
     <footer>
-            <p>
+
+        <p>
             Official HTML reference:
             <a href="https://www.w3.org/">W3C Website</a>
-            </p>
+        </p>
 
-            <p>
-                <a href="index.html#contact">Contact me</a>
+        <p>
+            <a href="index.html#contact">Contact me</a>
+        </p>
 
-            </p>
-            
-            <p>&copy; 2026 Dawit Aregawi. All rights reserved.</p>
-            <p>Last updated: <time datetime="2026-11-05">5 November 2026</time></p>
+        <p>&copy; 2026 Dawit Aregawi. All rights reserved.</p>
+
+        <p>
+            Last updated:
+            <time datetime="2026-11-05">5 November 2026</time>
+        </p>
 
     </footer>
-
 
 </body>
 </html>
