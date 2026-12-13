@@ -17,44 +17,52 @@ rel="stylesheet">
 </head>
 
 <body>
+
 <header id="top">
      <canvas id="logo" width="120" height="120">
         Dawit Aregawi logo
     </canvas>
-    <h1 >Dawit Aregawi</h1>
+    
     <img src="images/profile.jpg" 
          alt="Portrait of Dawit Aregawi smiling"
          title="Dawit Aregawi" 
          width="200" 
          height="200">
-    <p class="tagline">Software Engineering student and aspiring web developer.</p>
+    
+
+    <div class="hero-text">
+
+        <h1 >Dawit Aregawi</h1>
+        <p class="tagline">Software Engineering student and aspiring web developer.</p>
 
     
-    <button type="button" class="btn"
-            onclick="document.getElementById('hireDialog').showModal()">
-        Hire me
-    </button>
-
-    <dialog id="hireDialog">
-
-        <h2>Available for internships</h2>
-
-        <p>
-            I am available for internships and freelance web projects.
-        </p>
-
-        <p>
-            <a href="#contact">Send me a message</a>
-            or
-            <a href="files/cv.pdf" download>download my CV</a>.
-        </p>
-
-        <button type="button"
-                onclick="document.getElementById('hireDialog').close()">
-            Close
+        <button type="button" class="btn"
+                onclick="document.getElementById('hireDialog').showModal()">
+            Hire me
         </button>
 
-    </dialog>
+        <dialog id="hireDialog">
+
+            <h2>Available for internships</h2>
+
+            <p>
+                I am available for internships and freelance web projects.
+            </p>
+
+            <p>
+                <a href="#contact">Send me a message</a>
+                or
+                <a href="files/cv.pdf" download>download my CV</a>.
+            </p>
+
+            <button type="button"
+                    onclick="document.getElementById('hireDialog').close()">
+                Close
+            </button>
+
+        </dialog>
+    </div>
+    
     
 </header>
 
@@ -180,35 +188,35 @@ where the important content is &amp; helps screen readers.</p>
         
 <h3>Skill Levels</h3>
 
-<p>
+<p class="skill-row">
     <label for="lvl-html">HTML</label>
     <meter id="lvl-html" value="0.55" min="0" max="1">
         55%
     </meter>
 </p>
 
-<p>
+<p class="skill-row">
     <label for="lvl-django">django</label>
     <meter id="lvl-django" value="0.75" min="0" max="1">
         75%
     </meter>
 </p>
 
-<p>
+<p class="skill-row">
     <label for="lvl-networking">networking</label>
     <meter id="lvl-networking" value="0.35" min="0" max="1" low="0.4">
         35%
     </meter>
 </p>
 
-<p>
+<p class="skill-row">
     <label for="lvl-python">Python</label>
     <meter id="lvl-python" value="0.75" min="0" max="1">
         75%
     </meter>
 </p>
 
-<p>
+<p class="skill-row">
     <label for="lvl-js">JavaScript</label>
     <meter id="lvl-js"
            value="0.2"
@@ -580,37 +588,39 @@ where the important content is &amp; helps screen readers.</p>
             Ethiopia
         </p>
 
-        <p>
-            Email:
-            <a href="mailto:dawitaregawi400@example.com">
-                dawitaregawi400@example.com
-            </a>
-        </p>
+        <div class="contact-links">
+                <p>
+                Email:
+                <a href="mailto:dawitaregawi400@example.com">
+                    dawitaregawi400@example.com
+                </a>
+            </p>
 
-        <p>
-            Phone:
-<a href="tel:+251982234170">+251&nbsp;982&nbsp;234&nbsp;170</a>        </p>
+            <p>
+                Phone:
+                <a href="tel:+251982234170">+251&nbsp;982&nbsp;234&nbsp;170</a>        </p>
 
-        <p>
-            GitHub:
-            <a href="https://github.com/aregawidawit8-eng">
-                github.com/aregawidawit8-eng
-            </a>
-        </p>
+            <p>
+                GitHub:
+                <a href="https://github.com/aregawidawit8-eng">
+                    github.com/aregawidawit8-eng
+                </a>
+            </p>
 
-        <p>
-            LinkedIn:
-            <a href="https://www.linkedin.com/in/dawit-aregawi/">
-                linkedin.com/in/dawit-aregawi
-            </a>
-        </p>
+            <p>
+                LinkedIn:
+                <a href="https://www.linkedin.com/in/dawit-aregawi/">
+                    linkedin.com/in/dawit-aregawi
+                </a>
+            </p>
 
-        <p>
-            <a href="files/cv.pdf" download>
-                Download my <abbr title="Curriculum Vitae">CV</abbr> (PDF)
-            </a>
-        </p>
+            <p>
+                <a href="files/cv.pdf" download>
+                    Download my <abbr title="Curriculum Vitae">CV</abbr> (PDF)
+                </a>
+            </p>
 
+        </div>
 
         <h3>Connect with me</h3>
 
