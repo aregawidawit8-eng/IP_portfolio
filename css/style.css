@@ -1,11 +1,23 @@
-/* ---------- Color Palette ---------- 
-   Primary: #2563EB
-   Dark:    #1E293B
-   Accent:  #F59E0B
-   Light:   #F8FAFC
-   Muted:   #64748B
-   White:   #FFFFFF
-*/
+/* ---------- Variables ---------- */
+
+:root {
+    --primary: #2563EB;
+    --primary-dark: #0b2d55;
+    --accent: #F59E0B;
+
+    --text: #1E293B;
+    --muted: #64748B;
+
+    --bg: #F8FAFC;
+    --surface: #FFFFFF;
+    --border: #D5DDE8;
+
+    --overlay: rgba(248, 250, 252, 0.88);
+    --glow: #FEF3C7;
+
+    --space: 1rem;
+    --radius: 0.5rem;
+}
 
 /* ---------- Reset ---------- */
 * {
@@ -15,8 +27,8 @@
 /* ---------- Base ---------- */
 
 body {
-    background-color: #F8FAFC;
-    color: #1E293B;
+    background-color: var(--bg);
+    color: var(--text);
     font-family: 'Poppins', Arial, sans-serif;
     font-size: 1rem;
     line-height: 1.6;
@@ -27,7 +39,7 @@ body {
 main {
     max-width: 900px;
     margin: 0 auto;
-    padding: 0 1rem;
+    padding: 0 var(--space);
 }
 
 /* ---------- Lab 23: Flexbox ---------- */
@@ -59,15 +71,15 @@ footer p {
 /* ---------- Colors ---------- */
 
 h1 {
-    color: #2563EB;
+    color: var(--primary);
 }
 
 h2 {
-    color: rgb(37, 99, 235);
+    color: var(--primary);
 }
 
 h3 {
-    color: hsl(221, 83%, 53%);
+    color: var(--primary);
 }
 
 mark {
@@ -106,7 +118,7 @@ h3 {
 /* ---------- Links ---------- */
 
 a {
-    color: #2563EB;
+    color: var(--primary);
     text-decoration: none;
 }
 
@@ -135,7 +147,7 @@ h1, h2, h3 {
 .tagline {
     text-align: center;
     font-size: 1.2rem;
-    color: #64748B;
+    color: var(--text);
     letter-spacing: 1px;
 }
 
@@ -143,12 +155,13 @@ h1, h2, h3 {
 /* ---------- Buttons ---------- */
 
 .btn {
-    background-color: #2563EB;
+    background-color: var(--primary);
     color: #FFFFFF;
     font-family: inherit;
     font-size: 1rem;
     border: none;
     cursor: pointer;
+    border-radius: var(--radius);
 }
 
 .btn-secondary {
@@ -159,7 +172,7 @@ h1, h2, h3 {
 /* ---------- Project Cards ---------- */
 
 .card {
-    background-color: #FFFFFF;
+    background-color: var(--surface);
 }
 
 
@@ -168,9 +181,8 @@ h1, h2, h3 {
 /* ---------- Contact ---------- */
 #contact {
     background-image: linear-gradient(
-        rgba(248, 250, 252, 0.88),
-        rgba(248, 250, 252, 0.88)
-    ),
+        var(--overlay),
+        var(--overlay)    ),
     url("../images/contact-bg.jpg");
 
     background-size: cover;
@@ -193,7 +205,7 @@ nav a {
 /* Child Selector */
 
 .card > p {
-    color: #64748B;
+    color: var(--muted);
 }
 
 
@@ -217,10 +229,12 @@ input[type="number"],
 input[type="date"],
 select,
 textarea {
-    border: 2px solid #2563EB;
+    border: 2px solid var(--primary);
     font-family: inherit;
     font-size: 1rem;
     padding: 0.4rem;
+    background-color: var(--surface);
+    color: var(--text);
 }
 /* ---------- Abbreviations ---------- */
 
@@ -255,7 +269,7 @@ a[download]::before {
 }
 h2::before {
     content: "// ";
-    color: #F59E0B;
+    color: var(--accent);
 }
 h2 + p::first-line {
     font-weight: 600;
@@ -263,7 +277,7 @@ h2 + p::first-line {
 /* ---------- Link States ---------- */
 
 a:link {
-    color: #2563EB;
+    color: var(--primary);
 }
 
 a:visited {
@@ -271,7 +285,7 @@ a:visited {
 }
 
 a:hover {
-    color: #F59E0B;
+    color: var(--accent);
     text-decoration: underline;
 }
 
@@ -314,7 +328,7 @@ nav a {
     display: inline-block;
     padding: 0.5rem 1rem;
     margin: 0.25rem;
-    border: 2px solid #2563EB;
+    border: 2px solid var(--primary);
 }
 /* ---------- Skill Labels ---------- */
 
@@ -330,7 +344,7 @@ aside {
     padding: 1.5rem;
 }
 aside {
-    border-left: 6px solid #F59E0B;
+    border-left: 6px solid var(--accent);
 }
 
 /* ---------- Project Cards ---------- */
@@ -338,8 +352,8 @@ aside {
 .card {
     padding: 1rem 1.5rem;
     margin: 1rem 0;
-    border: 1px solid #D5DDE8;
-    border-left: 4px solid #F59E0B;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
 }
 /* ---------- Responsive Media ---------- */
 
@@ -365,19 +379,19 @@ iframe {
 fieldset {
     margin: 0 0 1rem;
     padding: 1rem;
-    border: 2px solid #D5DDE8;
+    border: 2px solid var(--border);
 }
 /* ---------- Tables ---------- */
 
 table {
     border-collapse: collapse;
     margin: 1rem 0;
-    background-color: #FFFFFF;
+    background-color: var(--surface);
 }
 
 th,
 td {
-    border: 1px solid #C5D0DE;
+    border: 1px solid var(--border);
     padding: 0.5rem 0.75rem;
 }
 
@@ -393,7 +407,7 @@ ul ul {
 /* ---------- Header ---------- */
 header {
     background-image: url("../images/pattern.png"),
-                      linear-gradient(135deg, #2563EB, #1E293B);
+                      linear-gradient(135deg, var(--primary), #1E293B);
     color: #FFFFFF;
 }
 header h1 {
@@ -415,15 +429,15 @@ header a:hover {
 }
 
 header .btn {
-    background-color: #F59E0B;
+    background-color: var(--accent);
     color: #1E293B;
 }
 /* ---------- Aside ---------- */
 aside {
     background-image: radial-gradient(
         circle at top left,
-        #FEF3C7,
-        #FFFFFF 70%
+        var(--glow),
+        var(--surface) 70%
     );
 }
 
@@ -463,6 +477,7 @@ clear: both; /* start below the floated image */
 .card {
 overflow: auto; 
 position: relative;
+border-radius: var(--radius);
 }
 
 .badge {
@@ -527,9 +542,10 @@ z-index: 100;
     width: 90%;
     max-width: 420px;
     padding: 2rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+    background-color: var(--surface);    
+    border: 1px solid var(--border);
     text-align: center;
+    border-radius: var(--radius);
 }
 .hero-text,
 .hero-text h1,
@@ -550,8 +566,9 @@ z-index: 100;
 .contact-links p {
     margin: 0;
     padding: 0.4rem 0.8rem;
-    background-color: white;
-    border: 1px solid #d5dde8;
+    background-color: var(--surface);    
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
 }
 .skill-row {
     display: flex;
